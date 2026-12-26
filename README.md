@@ -1,6 +1,6 @@
 # DOR_DOD
 
-## StakeHolder
+## Stakeholder
 1.Student
 
 ## User Stories
@@ -19,7 +19,7 @@ As a student I want to search for a book online so that I can find the book I ne
 
 
 
-## StakeHolder
+## Stakeholder
 2.librarian
 
 ## User Stories
@@ -37,7 +37,7 @@ As a librarian, I want to register on the system so that I can manage library ac
 
 
 
-## StakeHolder
+## Stakeholder
 3.Admin
 
 ## User Stories
